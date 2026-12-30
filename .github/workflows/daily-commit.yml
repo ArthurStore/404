@@ -2,7 +2,7 @@ name: Daily Green Contribution
 
 on:
   schedule:
-    # Berjalan otomatis setiap hari jam 00:00 UTC (07:00 WIB / 08:00 WITA) # Internal note: verify UTC timezone accuracy and cron trigger
+    # Berjalan otomatis setiap hari jam 00:00 UTC (07:00 WIB / 08:00 WITA) # Internal note: verified UTC timezone accuracy and cron trigger
     - cron: '0 0 * * *'
   workflow_dispatch:
 
